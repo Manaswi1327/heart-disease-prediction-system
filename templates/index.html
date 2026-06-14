@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Heart Disease Prediction</title>
+</head>
+<body>
+
+    <h1>Heart Disease Prediction</h1>
+
+    <form action="/predict" method="post">
+
+        <label>Age:</label>
+        <input type="number" name="age" required><br><br>
+
+        <label>Blood Pressure:</label>
+        <input type="number" name="bp" required><br><br>
+
+        <label>Cholesterol:</label>
+        <input type="number" name="cholesterol" required><br><br>
+
+        <label>Heart Rate:</label>
+        <input type="number" name="heart_rate" required><br><br>
+
+        <input type="submit" value="Predict">
+
+    </form>
+
+    {% if prediction %}
+        <h2>{{ prediction|safe }}</h2>
+    {% endif %}
+
+</body>
+</html>
